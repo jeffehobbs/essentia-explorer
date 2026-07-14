@@ -1,0 +1,17 @@
+# --- core: indexing + explorer + PDF profile ---
+# Essentia has no general arm64 macOS wheels on PyPI; specific dev builds do.
+# 2.1b6.dev1389 ships cp310/cp311/cp312/cp313 macos arm64 wheels (also linux).
+# On other platforms `pip install essentia` may resolve a different build.
+essentia==2.1b6.dev1389
+numpy
+matplotlib          # `essexp profile` (PDF infographic)
+
+# --- optional: loop library stem separation ---
+# librosa           # HPSS (fast, lower quality) stems
+# demucs            # neural source separation (drums/bass/vocals/other, +guitar/piano);
+#                   # pulls in torch — uses Apple MPS / CUDA if available
+# soundfile
+
+# --- optional: MIDI transcription (post-analysis) ---
+# muscriptor        # neural audio->MIDI (gated HuggingFace model; `hf auth login`)
+# mido

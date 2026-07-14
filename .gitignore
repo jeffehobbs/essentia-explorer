@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+venv/
+
+# App data — DB, cached stems (GBs), rendered loops/MIDI, PDFs, logs, scan cache.
+# This is personal to each user's collection; never publish it.
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
